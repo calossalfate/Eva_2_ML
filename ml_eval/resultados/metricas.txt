@@ -1,0 +1,24 @@
+LR CV acc: 0.825 ± 0.068
+RF CV acc: 0.775 ± 0.052
+Test acc LR: 0.867  AUC: 0.951
+Test acc RF: 0.833  AUC: 0.921
+
+Classification Report LR:
+              precision    recall  f1-score   support
+
+           0       0.94      0.83      0.88        36
+           1       0.79      0.92      0.85        24
+
+    accuracy                           0.87        60
+   macro avg       0.86      0.88      0.86        60
+weighted avg       0.88      0.87      0.87        60
+
+Classification Report RF:
+              precision    recall  f1-score   support
+
+           0       0.88      0.83      0.86        36
+           1       0.77      0.83      0.80        24
+
+    accuracy                           0.83        60
+   macro avg       0.83      0.83      0.83        60
+weighted avg       0.84      0.83      0.83        60
